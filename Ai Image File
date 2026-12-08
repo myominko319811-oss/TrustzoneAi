@@ -1,0 +1,22 @@
+├── src/
+│   ├── components/
+│   │   ├── ChatApp.tsx          (ChatGPT UI, စကားပြောခြင်း၊ မော်ဒယ်ရွေးချယ်မှု၊ အသံ/ပုံစနစ်များ)
+│   │   ├── Logo.tsx             (TrustZone Digital Green "Z" Logo)
+│   │   ├── AuthDialog.tsx       (Login/Signup Dialog)
+│   │   └── AdminApiKeys.tsx     (Admin API Key စီမံခန့်ခွဲမှု UI)
+│   ├── routes/
+│   │   ├── index.tsx            (ပင်မ Home မျက်နှာပြင်)
+│   │   ├── c.$threadId.tsx      (Chat Thread တစ်ခုချင်းစီအတွက် URL)
+│   │   ├── admin.tsx            (Admin Dashboard စာမျက်နှာ)
+│   │   ├── studio.tsx           (Browser-based Video Editor)
+│   │   └── api/
+│   │       ├── chat.ts          (Orynx / AI Streaming Proxy API)
+│   │       └── search.ts        (Web Search API)
+│   ├── lib/
+│   │   ├── chat-store.ts        (Local Chat Threads သိမ်းဆည်းသည့် Store)
+│   │   ├── free-image.server.ts (Credit မကုန်ဘဲ အခမဲ့ ပုံထုတ်သည့် Server Logic)
+│   │   ├── api-keys.server.ts   (API Keys များ လုံခြုံစွာ Encrypt လုပ်ပြီး သိမ်းသည့် Logic)
+│   │   └── video.functions.ts   (Video Projects စီမံသည့် Server Logic)
+│   ├── styles.css               (TrustZone Green & Dark Theme UI Styling)
+│   └── start.ts / router.tsx    (TanStack Start Routing & Server Setup)
+├── package.json / tsconfig.json
